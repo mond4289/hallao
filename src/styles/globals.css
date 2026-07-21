@@ -16,7 +16,7 @@
   --ink: #4A2E3B;
   --ink-soft: #8A7180;
   --shadow: rgba(74, 46, 59, 0.10);
-  font-family: "Noto Sans Lao", "Phetsarath OT", sans-serif;
+  font-family: "Noto Sans Lao", sans-serif;
 }
 
 * { box-sizing: border-box; }
